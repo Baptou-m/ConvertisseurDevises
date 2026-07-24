@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">ConvertisseurDevises</string>
+    <string name="title">ConvertisseurDevises</string>
+    <string name="incoming_currency">Devise entrante</string>
+    <string name="outgoing_currency">Devise sortante</string>
+    <string name="enter_amount">Entrez le montant</string>
+    <string name="ratio_label">Ratio de %1$s</string>
+    <string name="refresh_button">Màj les taux d\'échange</string>
+    <string name="error_network">Erreur : Vérifiez votre connexion internet</string>
+    <string name="error_server">Erreur serveur</string>
+</resources>
