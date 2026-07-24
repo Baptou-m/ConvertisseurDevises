@@ -29,4 +29,4 @@ Pour compiler l'application vous-même :
 Ce projet est sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour plus de détails.
 
 ---
-Développé par **bmchr**.
+Développé par **bmchr** !
